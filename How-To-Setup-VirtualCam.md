@@ -1,4 +1,3 @@
-# How to use EmojiCam / EmojiCamを使用する方法
 EmojiCamはブラウザで動作するツールなので，Zoomなどのアプリケーションなどに送るためにはカメラ入力に変換する必要があります．
 カメラ入力への変換はNDI Toolsを使用する方法とCamTwistを使用する方法，OBS Virtual Inputを使用する方法などがあります．
 
